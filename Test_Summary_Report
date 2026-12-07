@@ -1,0 +1,49 @@
+# TEST SUMMARY REPORT – E-COMMERCE WEBSITE
+
+## 1. Project Information
+
+| Item | Description |
+|---|---|
+| Project Name | E-commerce Website |
+| Website Under Test | https://www.saucedemo.com/ |
+| Testing Type | Manual Functional Testing |
+| Tester | Pham Trang |
+| Test Environment | Windows 10/11 – Google Chrome |
+| Test Cases | 29 |
+| Project Status | In Progress |
+
+## 2. Testing Scope
+
+The testing covers the following modules:
+
+- Login
+- Logout
+- Product
+- Sorting
+- Shopping Cart
+- Checkout
+- Order
+
+## 3. Test Execution Summary
+
+| Test Result | Number |
+|---|---:|
+| Total Test Cases | 29 |
+| Passed | 0 |
+| Failed | 0 |
+| Blocked | 0 |
+| Not Run | 29 |
+
+**Note:** Testing has not been executed yet. All test cases are currently marked as Not Run.
+
+## 4. Defect Summary
+
+No defects have been recorded because test execution has not started.
+
+## 5. Conclusion
+
+The test documentation has been prepared, including the Test Plan, Test Scenarios, Test Cases, Test Execution Report, and Bug Report.
+
+The next step is to execute the test cases, record actual results, capture testing evidence, and update this report based on the execution results.
+
+**Project Status: In Progress**
