@@ -1,4 +1,3 @@
-
 # TEST SCENARIOS – E-COMMERCE WEBSITE
 
 ## 1. Login Module
@@ -65,5 +64,6 @@
 | TS_ORDER_02 | Complete an order successfully |
 | TS_ORDER_03 | Verify order confirmation message |
 
-**Total: 30 Test Scenarios**
+---
 
+**Total: 29 Test Scenarios**
